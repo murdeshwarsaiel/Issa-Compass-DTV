@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Issa Compass · About this redesign</title>
+  <meta name="description" content="Why Issa Compass's DTV application page becomes a dated plan: the problem, the evidence, what the concept does, and what is still assumed.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">
+      <svg class="brand-mark" viewBox="0 0 315 315" aria-hidden="true" focusable="false"><path d="M112.275 113.521C76.3979 149.996 75.7646 239.341 75.7646 239.341C75.7646 239.341 170.849 238.423 207.144 198.864C240.851 162.128 239.243 75.2996 239.243 75.2996C239.243 75.2996 148.587 76.6044 112.275 113.521ZM157.497 186.772C141.331 186.772 128.226 173.667 128.226 157.5C128.226 141.334 141.331 128.229 157.497 128.229C173.664 128.229 186.769 141.334 186.769 157.5C186.769 173.667 173.664 186.772 157.497 186.772Z"/><path d="M157.5 0C70.5137 0 0 70.5137 0 157.5C0 244.486 70.5137 315 157.5 315C244.486 315 315 244.486 315 157.5C315 70.5137 244.486 0 157.5 0ZM157.5 294.774C82.9075 294.774 20.2263 232.092 20.2263 157.5C20.2263 82.9075 82.9075 20.2263 157.5 20.2263C232.092 20.2263 294.774 82.9075 294.774 157.5C294.774 232.092 232.092 294.774 157.5 294.774Z"/></svg>
+      <span>Issa Compass</span>
+      <span class="brand-tag">Concept</span>
+    </a>
+    <nav class="topnav"><a href="./">Try the prototype</a></nav>
+  </header>
+
+  <main class="app prose">
+    <h1>From a list of uploads to "when can I file, and what do I do today?"</h1>
+    <p class="lede">A redesign of the DTV application page in Issa Compass. Today it's a checklist: upload ten documents in three stages. This concept keeps those documents and stages, and turns them into a dated plan that answers the two questions applicants actually have.</p>
+
+    <h2>The problem</h2>
+    <p>Applying for a DTV is a timing problem disguised as a paperwork problem. The money has to be held for months before it counts. Some documents expire: a police certificate is good for 3 to 6 months, a bank statement for weeks. Others can only be got near the end. Upload too early and you're asked again; too late and you miss your date.</p>
+    <p>Issa's page lists what to upload but not when. Its preliminary review checks the bank statement, but the result doesn't turn into a filing date. So applicants work the calendar out themselves, or ask a case manager.</p>
+    <p>The visa finder before it has the same gap. It gives one verdict from a few self-reported answers, treats "not sure" as "no", and doesn't tell someone who is close how close they are.</p>
+
+    <h2>Evidence</h2>
+    <ul>
+      <li><strong>Issa's app:</strong> the signed-in case page, its three stages and its checks, read on a real case. In the finder, "not sure" about savings gives a Tourist visa, and one baht under the threshold gives Tourist with no explanation.</li>
+      <li><strong>Official rules:</strong> embassies differ. Washington DC asks for 3 months of balance history; Budapest for a six-month statement. Since 31 Aug 2026 your type of residence matters too: a UK work visa doesn't count in London.</li>
+      <li><strong>Users:</strong> forum posts from people who had the money but were rejected because one month dipped below, funds were split across accounts, or the balance had only just arrived.</li>
+      <li><strong>Competitors:</strong> no interactive tool explains a near-miss or dates the steps. That depth exists only in long articles.</li>
+    </ul>
+
+    <h2>What the page does</h2>
+    <ul>
+      <li><strong>One answer at the top:</strong> the day you can file, as a large date, with a timeline of the months your money has been held and a flag on the filing day.</li>
+      <li><strong>Four states, one page:</strong> before the statement check (a rough guess from your answers), not ready yet (the check says when), collecting documents, and ready to file. The panel's colour changes with each, so you can tell where you stand at a glance.</li>
+      <li><strong>Built on Issa's own check:</strong> the date comes from Issa's existing preliminary review of the statement, not from self-reported numbers.</li>
+      <li><strong>Today's one thing:</strong> the single most urgent step, on the first screen. In the "not ready yet" state that's ordering the police certificate, because it takes weeks.</li>
+      <li><strong>A dated plan, or Issa's list:</strong> the Plan view puts each document on the day it can be uploaded. The List view shows Issa's three familiar stages, so nobody has to learn a new layout.</li>
+      <li><strong>Upload early:</strong> documents that aren't due yet stay open. Upload one now and the page warns that it may not count by the filing day.</li>
+      <li><strong>Every upload is reviewed:</strong> each document is checked, passes or comes back with a reason (a photo over 200 KB, for example). A replacement is checked while the old file keeps counting.</li>
+      <li><strong>Keep the money where it is:</strong> the rule that catches people, in your own currency, with a margin for exchange rates. One dip below 500,000 THB restarts the clock.</li>
+      <li><strong>The statement, read month by month:</strong> a chart of the lowest balance each month, showing the dip that restarted the clock.</li>
+      <li><strong>Place:</strong> the embassies you can actually use, each with its own rules. Same money, different date.</li>
+      <li><strong>Last checks before filing:</strong> the four avoidable portal mistakes (photo size, file limits, applying from inside Thailand, untranslated documents), checked before the non-refundable fee.</li>
+      <li><strong>The e-visa form, pre-filled:</strong> identity details read from passed documents, in the same sections as the form, each one copyable.</li>
+      <li><strong>After you file:</strong> how long a decision usually takes at your embassy, and the two things not to do while you wait: move the money or travel without asking.</li>
+      <li><strong>Calendar and case manager:</strong> the key dates go to your calendar in one file. Your case manager sees the same plan, so you never explain it twice.</li>
+      <li><strong>The DTV at a glance:</strong> what it gives you, what it doesn't allow, and what comes with living on it, with Issa's money-back guarantee written as plan steps.</li>
+      <li><strong>Trust:</strong> where a rule isn't published, the page says so next to it and links the source.</li>
+      <li><strong>Three questions to start:</strong> what brings you to Thailand, where you're a citizen and live, and what's in your account. Every answer can be changed later without losing uploads.</li>
+      <li><strong>Issa's own shell:</strong> the same sidebar and logo. The sidebar stays as icons and opens on hover.</li>
+    </ul>
+
+    <h2>What's real and what's assumed</h2>
+    <p>Rules marked official were read on Thai government and embassy pages on 1 Dec 2026, including the Washington DC, London, Budapest, Singapore and Ho Chi Minh City pages and the foreign ministry's 31 Aug notice. Where sources conflict or nothing is published (London's holding period and statement age, everything about Berlin), the plan takes the stricter reading and says so on the page. No embassy publishes rejection rates, so the page shows no approval odds.</p>
+    <p>Some dates rest on assumptions that need confirming before this ships:</p>
+    <ul>
+      <li><strong>Reviews are simulated.</strong> In the real product they are Issa's existing preliminary review and document checks. The page labels this wherever a review appears.</li>
+      <li><strong>The police certificate takes 21 days.</strong> Real times range from about 2 to 4 weeks; the date moves when yours arrives.</li>
+      <li><strong>A review takes 5 days.</strong> This adds the gap between the money qualifying and the filing day.</li>
+      <li><strong>Exchange rates are fixed.</strong> The real product would use a live rate, as Issa already does elsewhere.</li>
+      <li><strong>The statement and identity details are samples.</strong> Nothing is uploaded and nothing leaves the browser.</li>
+    </ul>
+    <p>Guarantee conditions come from Issa's terms as of 29 Nov 2026.</p>
+
+    <h2>What I'd build next</h2>
+    <ul>
+      <li><strong>Replace the assumptions:</strong> processing times from Issa's own cases (as a range, with a sample size and date), the real review turnaround, and a live exchange rate.</li>
+      <li><strong>Live status tracking:</strong> the portal's statuses, explained for your embassy, with a nudge when the embassy asks for something.</li>
+      <li><strong>Rule-change alerts:</strong> rules are stored as data, so only the plans a change affects get told.</li>
+      <li><strong>One clock after approval:</strong> 180-day stays, the extension, 90-day reports and the 5-year expiry, reusing Issa's existing 90-day calculator.</li>
+      <li><strong>What-if planning:</strong> "if I withdraw for a trip in March, when can I file?"</li>
+      <li><strong>Family plans:</strong> a spouse and children under 20 on one plan.</li>
+    </ul>
+
+    <h2>Risks I'd design around</h2>
+    <ul>
+      <li><strong>Legal liability:</strong> show common problems at an embassy, never a percentage chance of approval.</li>
+      <li><strong>A wrong date:</strong> every date says what it rests on, and moves when the facts do. Publish how often "file from" dates turned out right.</li>
+      <li><strong>Sensitive documents:</strong> read bank statements and show exactly what was read.</li>
+      <li><strong>Stale rules:</strong> every rule needs an owner and a "last checked" date the user can see.</li>
+    </ul>
+
+    <h2>How I'd measure it</h2>
+    <ul>
+      <li>Rejections and re-uploads per application</li>
+      <li>Documents uploaded too early and asked for again</li>
+      <li>Time from passing the statement check to filing</li>
+      <li>Case-manager messages asking "when can I file?"</li>
+      <li>Near-miss applicants who come back on their date</li>
+    </ul>
+
+    <div class="btn-row"><a class="btn btn-primary" href="./">Try the prototype</a></div>
+  </main>
+
+  <footer class="footer">
+    <p>A design concept for a take-home exercise. Not affiliated with or endorsed by Issa Compass, and not legal advice.</p>
+  </footer>
+</body>
+</html>
