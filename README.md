@@ -8,7 +8,7 @@
 It turns a checklist of uploads into a dated plan that answers two questions:<br>
 *when can I file, and what do I do today?*
 
-[Try the prototype](#run-it) · [Jump to a state](#jump-to-a-state) · [Why it's built this way](#design-decisions) · [Research](#research)
+**[Open the live prototype →](https://murdeshwarsaiel.github.io/Issa-Compass-DTV/)**<br><br>[Jump to a state](#jump-to-a-state) · [Why it's built this way](#design-decisions) · [Research](#research)
 
 <br>
 
@@ -63,7 +63,7 @@ The page is one plan that moves through four states. The panel's colour changes 
 
 ## Run it
 
-No build step, no dependencies. Plain HTML, CSS and JavaScript.
+Live at **<https://murdeshwarsaiel.github.io/Issa-Compass-DTV/>**, served by GitHub Pages. To run it yourself: no build step, no dependencies, plain HTML, CSS and JavaScript.
 
 Clone or download this repository, then from its folder:
 
@@ -75,14 +75,16 @@ Open <http://localhost:4330>. Any static server works, and so does GitHub Pages 
 
 ### Jump to a state
 
-Skip the three questions and open the plan as a sample UK remote worker. These links work once it's running locally:
+Skip the three questions and open the plan as a sample UK remote worker:
 
-| State | Local link |
+| State | Live link |
 |---|---|
-| Before the check | [`?demo=guess`](http://localhost:4330/?demo=guess) |
-| Not ready yet | [`?demo=wait`](http://localhost:4330/?demo=wait) |
-| Collecting | [`?demo=collect`](http://localhost:4330/?demo=collect) |
-| Ready to file | [`?demo=file`](http://localhost:4330/?demo=file) |
+| Before the check | [`?demo=guess`](https://murdeshwarsaiel.github.io/Issa-Compass-DTV/?demo=guess) |
+| Not ready yet | [`?demo=wait`](https://murdeshwarsaiel.github.io/Issa-Compass-DTV/?demo=wait) |
+| Collecting | [`?demo=collect`](https://murdeshwarsaiel.github.io/Issa-Compass-DTV/?demo=collect) |
+| Ready to file | [`?demo=file`](https://murdeshwarsaiel.github.io/Issa-Compass-DTV/?demo=file) |
+
+Running it locally, add the same `?demo=` to <http://localhost:4330>.
 
 Inside the prototype, the bar above the plan switches between the same four states.
 
@@ -167,7 +169,7 @@ Written while the work was in progress, so the earlier reports call the concept 
 1. Push this folder to the root of a public repository's `main` branch.
 2. In the repository, open **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, then `main` and `/ (root)`.
-4. The site appears at `https://<username>.github.io/<repo>/` within a couple of minutes. The `?demo=` links work there too.
+4. The site appears at `https://<username>.github.io/<repo>/` within a couple of minutes. This one is at <https://murdeshwarsaiel.github.io/Issa-Compass-DTV/>.
 
 <br>
 
